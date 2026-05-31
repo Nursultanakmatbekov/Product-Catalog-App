@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Product Catalog App</string>
+
+    <string name="back">Назад</string>
+    <string name="retry">Повторить</string>
+
+    <string name="product_list_title">Каталог товаров</string>
+    <string name="product_list_compare">Сравнение</string>
+    <string name="product_list_compare_count">Выбрано: %1$d из 2</string>
+    <string name="product_list_compare_add">+ Сравнить</string>
+    <string name="product_list_compare_selected">✓</string>
+    <string name="product_list_pagination_forward">Вперед</string>
+    <string name="product_list_pagination_page">Страница %1$d</string>
+    <string name="compare_products_btn">Compare Products (%1$d/2)</string>
+
+    <string name="product_details_title">Детали товара</string>
+    <string name="product_details_description_title">Описание товара</string>
+    <string name="product_details_rating">Рейтинг: %1$.1f</string>
+    <string name="product_details_in_stock">В наличии: %1$d шт.</string>
+    <string name="product_details_out_of_stock">Нет на складе</string>
+    <string name="product_details_price_format">$%1$.2f</string>
+    <string name="product_details_discount_format">-%1$d%%</string>
+
+    <string name="compare_title">Сравнение товаров</string>
+    <string name="compare_product_1">Товар 1</string>
+    <string name="compare_product_2">Товар 2</string>
+    <string name="compare_row_title">Название:</string>
+    <string name="compare_row_category">Категория:</string>
+    <string name="compare_row_price">Цена:</string>
+    <string name="compare_row_discount">Скидка:</string>
+    <string name="compare_row_rating">Рейтинг:</string>
+    <string name="compare_row_stock">Склад:</string>
+
+</resources>
